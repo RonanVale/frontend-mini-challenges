@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="index.js" type="module"></script>
+    <script src="../../helpers/header.js" type="module"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container text-center">
+      <p>Use up & down arrows to navigate on suggestions</p>
+      <input
+        type="search"
+        id="userInput"
+        autocomplete="off"
+        spellcheck="false"
+        type="text"
+        placeholder="Search for Country"
+        aria-label="Search"
+        role="combobox"
+        aria-autocomplete="list"
+      />
+      <ul class="suggestions"></ul>
+    </div>
+  </body>
+</html>
